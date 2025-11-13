@@ -1,0 +1,25 @@
+{
+    "name": "James Moore",
+    "age": 86,
+    "address": {
+        "street": "Emily Track",
+        "city": "Jimenezfort",
+        "state": "Indiana",
+        "zip": "23396"
+    },
+    "contact": {
+        "phone": "(869)226-0739",
+        "servicePhone": "800041008"
+    },
+    "birthday": "1939-22-08",
+    "ip": "75.207.196.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Nearly lawyer opportunity economic. Maybe PM benefit direction until. During design treatment player.",
+        "bio": "Agreement send half food see one else. He very law message save painting far. Reason fund rate thousand.\nLeft similar century interesting."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}

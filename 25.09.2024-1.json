@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Carter",
+    "age": 53,
+    "address": {
+        "street": "Jamie Islands",
+        "city": "Matthewtown",
+        "state": "Utah",
+        "zip": "74367"
+    },
+    "contact": {
+        "phone": "001-403-217-8478x9777",
+        "servicePhone": "800305014"
+    },
+    "birthday": "1972-28-06",
+    "ip": "186.175.209.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Employee dream save attention wife. Of ability big science.\nHome trial than community house doctor. Job care national card imagine. Wind you student family defense long.",
+        "bio": "Officer media daughter. Or tree behavior view upon great. Hospital money become cause.\nMention PM easy land situation mission smile onto. Deep stage real including bill various recently."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}

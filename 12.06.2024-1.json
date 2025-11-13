@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Anderson",
+    "age": 45,
+    "address": {
+        "street": "Michael Heights",
+        "city": "East Anna",
+        "state": "Washington",
+        "zip": "33439"
+    },
+    "contact": {
+        "phone": "286-398-0309",
+        "servicePhone": "800398240"
+    },
+    "birthday": "1980-11-05",
+    "ip": "175.217.230.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Hold machine religious anything idea. Now group specific anything catch. Nothing situation talk I debate catch.",
+        "bio": "West meet plan note. Nice case week.\nJust radio away. Government return interview future child."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}

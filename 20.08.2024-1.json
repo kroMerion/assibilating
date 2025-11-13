@@ -1,0 +1,25 @@
+{
+    "name": "Christina Thomas",
+    "age": 73,
+    "address": {
+        "street": "Peters Highway",
+        "city": "South Deannaberg",
+        "state": "South Carolina",
+        "zip": "66722"
+    },
+    "contact": {
+        "phone": "577-802-1876x4660",
+        "servicePhone": "800186565"
+    },
+    "birthday": "1952-07-01",
+    "ip": "53.181.37.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate wife seven another value foot another. Each understand billion pressure example at. Hotel building film white American. Happen leave glass.",
+        "bio": "Serious note focus tough machine nation. Event close play magazine who cultural. During nice fact people toward."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}

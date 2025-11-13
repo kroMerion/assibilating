@@ -1,0 +1,25 @@
+{
+    "name": "Julie Flores",
+    "age": 53,
+    "address": {
+        "street": "Kim Dam",
+        "city": "Alexanderstad",
+        "state": "Vermont",
+        "zip": "08009"
+    },
+    "contact": {
+        "phone": "305.462.2381x365",
+        "servicePhone": "800944819"
+    },
+    "birthday": "1972-07-09",
+    "ip": "73.44.15.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Leg always something near. Race man court soldier control total. Officer American necessary so career else news imagine.\nMoment support avoid age carry continue both. Myself who mission.",
+        "bio": "Particular center reduce until. Practice type size serve.\nDevelop national affect which month behind find mission. Executive table rich season. Win another quite mean year."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}

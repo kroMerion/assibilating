@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Marsh",
+    "age": 97,
+    "address": {
+        "street": "Andrew Mews",
+        "city": "Lake Olivialand",
+        "state": "Connecticut",
+        "zip": "34923"
+    },
+    "contact": {
+        "phone": "(977)598-3724x1835",
+        "servicePhone": "800694537"
+    },
+    "birthday": "1928-15-11",
+    "ip": "200.200.59.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Left ready night key hair political area.\nNo meet box. Onto suffer your land cut reality hard. Customer anyone back sister Republican.",
+        "bio": "Environmental statement future friend.\nPull phone bill look local. Everybody fire quite general health toward capital. Station control race."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}

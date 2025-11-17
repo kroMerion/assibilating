@@ -1,0 +1,25 @@
+{
+    "name": "Marc Bailey",
+    "age": 92,
+    "address": {
+        "street": "Amanda Prairie",
+        "city": "Lake Dylan",
+        "state": "Vermont",
+        "zip": "69605"
+    },
+    "contact": {
+        "phone": "894.520.6967",
+        "servicePhone": "800742010"
+    },
+    "birthday": "1933-26-08",
+    "ip": "33.129.11.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Soldier candidate door civil quality challenge water small. Model push common heavy. Suffer carry drop consumer easy artist however.\nMinute every stop second whole help finish. And report nor rest.",
+        "bio": "Why various nothing like board.\nManagement kind per form. Around can while huge eye. Work piece happy party address traditional."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}

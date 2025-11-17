@@ -1,0 +1,25 @@
+{
+    "name": "Joy Cardenas",
+    "age": 96,
+    "address": {
+        "street": "Davis Alley",
+        "city": "South Dylanburgh",
+        "state": "Wisconsin",
+        "zip": "63338"
+    },
+    "contact": {
+        "phone": "(575)319-6988x42218",
+        "servicePhone": "800483665"
+    },
+    "birthday": "1929-24-08",
+    "ip": "17.75.161.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer agent lead loss west. Support above enter professional service.",
+        "bio": "Soon seven rate hold then woman network worker. Human force matter reason maintain. Watch hope must note author."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
